@@ -39,8 +39,8 @@ aside a{padding:9px;text-decoration:underline}
 </style>
 <header role="img" aria-label="威海跨年 2027 年 1 月 1 至 3 日"></header>
 <nav aria-label="日期"><button>1/1 抵达</button><button>1/2 自驾</button><button>1/3 返京</button></nav>
-<main><section><h1></h1><a class="map" href="https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/#map-section">查看路线地图 〉</a></section>
-<div id="choice"></div><div id="list"></div></main>
+<main><section><h1></h1><a class="map" href="./guide.html?v=0820#map-section">查看路线地图 〉</a></section>
+<a href="#2" style="display:block;font-size:14px;color:#006962;background:#e3f6f1;padding:9px 10px;margin-top:8px;text-align:center">1 月 2 日 · 幸福门 08:20 取车 · 19:50 还车</a><div id="choice"></div><div id="list"></div></main>
 <footer></footer>
 <script>
 const hotel='威海市环翠区公园路8号凯里亚德酒店威海市中心威高广场店',station='威海站 疏站路6号',car='威海市环翠区幸福门银座家居',port='刘公岛客运中心'
@@ -73,7 +73,7 @@ const icon=d=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+d+'"/></sv
 const search=q=>'https://uri.amap.com/search?city=威海&keyword='+encodeURIComponent(q)+'&callnative=1'
 const original=document.querySelector('.map')
 original.insertAdjacentHTML('afterbegin',icon('M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15M15 6v15'))
-document.querySelector('footer').innerHTML=[['酒店',search(hotel),'M2 20V5m0 11h20v4m0-4v-5q0-3-3-3h-8v8M2 11h9'],['威海站',search(station),'M5 4Q5 2 12 2T19 4v12H5zM5 10h14M9 13h.1M15 13h.1M8 16l-4 6m12-6 4 6M6 20h12'],['原攻略',original.href.split('#')[0],'M5 2h14v20H5zM9 7h6M9 12h6M9 17h3']].map(([n,url,d])=>'<a href="'+url+'">'+icon(d)+n+'</a>').join('')
+document.querySelector('footer').innerHTML=[['酒店',search(hotel),'M2 20V5m0 11h20v4m0-4v-5q0-3-3-3h-8v8M2 11h9'],['威海站',search(station),'M5 4Q5 2 12 2T19 4v12H5zM5 10h14M9 13h.1M15 13h.1M8 16l-4 6m12-6 4 6M6 20h12'],['详细攻略',original.href.split('#')[0],'M5 2h14v20H5zM9 7h6M9 12h6M9 17h3']].map(([n,url,d])=>'<a href="'+url+'">'+icon(d)+n+'</a>').join('')
 const tabs=[...document.querySelectorAll('nav button')]
 function render(){
 const date=new Date(Date.now()+28800000).toISOString().slice(0,10)
@@ -86,7 +86,7 @@ document.querySelector('#list').innerHTML=days[day].concat(day>=2?end:[]).map(([
 if(day===1)document.querySelector('article:nth-child(3) p').insertAdjacentHTML('afterend','<details><summary style="color:var(--sea);cursor:pointer;padding:7px 0;font-size:14px">想去成山头？看备选时间</summary><p>仅在天气好、路况顺畅时考虑。10:40 离开烟墩角，约 11:30–12:30 游览成山头，13:00 午饭，14:15 看巨轮，15:30 到那香海。仍按 16:40 返程。若导航预计赶不上，就走主线。</p><a class="map" href="'+search('成山头风景区停车场')+'">导航到成山头停车场 〉</a></details>')
 }
 onhashchange=()=>{render();scrollTo(0,0)};render()
-if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js')
+if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
 </script>
 </html>
 
