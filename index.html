@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fdfbf7">
+<meta name="robots" content="noindex">
+<title>威海跨年 · 随身行程</title>
+<style>
+*{box-sizing:border-box}html{background:#e6eff1;color:#092039;font:16px Arial,"Microsoft YaHei",sans-serif;--sea:#007870;--paper:#fffdfa}
+body{margin:auto;max-width:610px;min-height:100vh;background:var(--paper);padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+header{aspect-ratio:1024/345;background:#cbe7f6 url(cover.jpg) top center/100% auto no-repeat}
+nav,footer{display:flex;background:var(--paper);z-index:1}nav{position:sticky;top:0;border-bottom:1px solid #ccd6da}
+button,a{color:inherit;font:inherit;cursor:pointer;border:0;background:none;text-decoration:none;touch-action:manipulation}
+nav button,footer a{flex:1;text-align:center;padding:14px 0;font-weight:bold;position:relative}
+nav button+button:before,footer a+a:before{content:"";position:absolute;left:0;border-left:1px solid #c7d1d4;height:17px;top:calc(50% - 8px)}
+[aria-pressed=true],.map,aside a{color:var(--sea)}
+nav [aria-pressed=true]:after{content:"";position:absolute;bottom:0;left:14%;width:72%;height:4px;border-radius:4px;background:currentColor}
+main{padding:0 4%}
+section,.go,.map,footer a,aside{display:flex;align-items:center;gap:5px}
+section{justify-content:space-between;border-bottom:1px solid #ccd6da}
+h1{font-size:21px;line-height:1.1;padding-left:9px;border-left:5px solid var(--sea);margin:16px 0}
+.map{font-size:14px;font-weight:bold;min-height:44px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+article{display:grid;grid-template-columns:17% 1fr auto;padding:14px 0 0;position:relative}
+time{font-weight:700;font-size:17px;line-height:23px;letter-spacing:-.4px}
+article div{position:relative;padding:0 5px 0 16px;min-height:52px}
+article div:before{content:"";position:absolute;left:0;top:10px;bottom:-24px;border-left:1.6px dashed #299b94}
+article:last-child div:before{display:none}
+article div:after{content:"";position:absolute;left:-4px;top:7px;border-radius:50%;border:2px solid var(--sea);background:white;width:6px;height:6px}
+b{font-size:16px;line-height:23px}p{color:#52616a;font-size:13px;line-height:1.5;margin:3px 0}
+.go{align-self:start;justify-content:center;color:#006962;font-size:14px;font-weight:bold;background:#daf4ed;border-radius:24px;min-height:40px;padding:0 10px}
+.go svg{width:16px}
+footer{position:fixed;bottom:0;width:100%;max-width:610px;border-top:1px solid #ccd6da;padding-bottom:env(safe-area-inset-bottom)}
+footer a{flex-direction:column;padding:9px 0;font-size:13px}footer svg{width:24px;height:24px}
+aside{padding:10px 0;flex-wrap:wrap;font-size:14px}aside button{padding:11px 14px;border-radius:8px;background:#edf1f2}
+aside [aria-pressed=true]{background:var(--sea);color:white}
+aside a{padding:9px;text-decoration:underline}
+@media(max-width:355px){time,b,nav button{font-size:14px}.go{padding:0 7px}.map{font-size:12px}article div{padding-left:12px}}
+</style>
+<header role="img" aria-label="威海跨年 2027 年 1 月 1 至 3 日"></header>
+<nav aria-label="日期"><button>1/1 抵达</button><button>1/2 自驾</button><button>1/3 返京</button></nav>
+<main><section><h1></h1><a class="map" href="https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/#map-section">查看路线地图 〉</a></section>
+<div id="choice"></div><div id="list"></div></main>
+<footer></footer>
+<script>
+const hotel='威海市环翠区公园路8号凯里亚德酒店威海市中心威高广场店',station='威海站 疏站路6号',car='威海市环翠区幸福门银座家居',port='刘公岛客运中心'
+const days=[
+[['21:30','抵达威海站','5 人约 6 座车或分两辆车，约 20–30 分钟到酒店。',hotel],
+['22:00','凯里亚德酒店','威高广场店 · 公园路 8 号。入住两晚，备好明早的早餐。',hotel],
+['22:05','威高广场 · 可选','附近吃点热食，明早 07:45 取车。','威高广场']],
+[['07:45','幸福门取车','银座家居自助点 · 领克 01。核对车况和还车位置。',car],
+['09:15','烟墩角','看天鹅、海草房。停村口东崮停车场，10:40 离开。','荣成烟墩角村'],
+['10:55','成山头 · 可选','晴天且时间充裕再去，风大直接去午餐。','成山头风景区停车场'],
+['12:15','成山镇午餐','吃热饭，顺便给手机充电。','荣成市成山镇'],
+['13:20','布鲁威斯号','停 1–4 号停车场，步行到沙滩。','布鲁威斯号搁浅巨轮'],
+['14:25','那香海','钻石沙滩、三角咖啡屋。16:05 出发去韩乐坊。','那香海钻石沙滩浴场'],
+['17:00','韩乐坊晚餐','19:25 前出发，给还车留足时间。','韩乐坊'],
+['19:50','幸福门还车','银座家居自助点，步行约 15 分钟回酒店。',car]],
+[['08:00','早餐、退房','行李寄存前台。今天打车，约 6 座或分两辆。',hotel],
+['08:40','幸福门 · 可选','经停拍照，赶时间可跳过。','威海幸福门'],
+['08:55','海源公园','看彩色渔船，09:30 离开。','海源公园'],
+['09:40','半月湾沙滩','北岸下车，10:15 离开。','半月湾北岸停车场'],
+['10:25','猫头山三号观景台','看悬崖海岸，再去二号台。','猫头山三号观景台'],
+['10:55','猫头山二号观景台','提前叫车，11:30 前回程。','猫头山二号观景台'],
+['11:55','回酒店取行李','打车去威海站附近午餐。',hotel]],
+[['07:35','问船班、退房存箱','停航就改走海源线。打车到客运中心。',port],
+['08:15','刘公岛客运中心','核对返程船班，船程约 15–20 分钟。',port],
+['08:40','甲午战争博物馆陈列馆','09:50 定远舰 → 10:25 海军公所。'],
+['11:45','最晚排队离岛','尽量提前回码头，给排队和取行李留时间。'],
+['12:00','下船后回酒店取箱','按实际到港时间调整，时间紧就直奔车站。',hotel]]]
+const end=[['13:55','威海站安检候车','疏站路 6 号，检票口看 12306。',station],['14:40','发车回北京南','车次和时间以本人车票为准。']]
+const icon=d=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+d+'"/></svg>'
+const search=q=>'https://uri.amap.com/search?city=威海&keyword='+encodeURIComponent(q)+'&callnative=1'
+const original=document.querySelector('.map')
+original.insertAdjacentHTML('afterbegin',icon('M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15M15 6v15'))
+document.querySelector('footer').innerHTML=[['酒店',search(hotel),'M2 20V5m0 11h20v4m0-4v-5q0-3-3-3h-8v8M2 11h9'],['威海站',search(station),'M5 4Q5 2 12 2T19 4v12H5zM5 10h14M9 13h.1M15 13h.1M8 16l-4 6m12-6 4 6M6 20h12'],['原攻略',original.href.split('#')[0],'M5 2h14v20H5zM9 7h6M9 12h6M9 17h3']].map(([n,url,d])=>'<a href="'+url+'">'+icon(d)+n+'</a>').join('')
+const tabs=[...document.querySelectorAll('nav button')]
+function render(){
+const date=new Date(Date.now()+28800000).toISOString().slice(0,10)
+const i=['#1','#2','#3','#island'].indexOf(location.hash)
+const day=i<0?({'2027-01-01':0,'2027-01-03':2}[date]??1):i
+tabs.forEach((b,j)=>{b.setAttribute('aria-pressed',j===Math.min(day,2));b.onclick=()=>location.hash=j+1})
+document.querySelector('h1').textContent=['抵达威海','荣成东线','海源沿线','刘公岛'][day]
+document.querySelector('#choice').innerHTML=day<2?'':'<aside><button aria-pressed="'+(day===2)+'" onclick="location.hash=3">海源线</button><button aria-pressed="'+(day===3)+'" onclick="location.hash=\'island\'">刘公岛</button><a href="tel:06315287807">电话问船班</a></aside>'
+document.querySelector('#list').innerHTML=days[day].concat(day>=2?end:[]).map(([t,n,d,q])=>'<article><time>'+t+'</time><div><b>'+n+'</b><p>'+d+'</p></div>'+(q?'<a class="go" aria-label="高德搜索'+q+'" href="'+search(q)+'">'+icon('M2 10L22 2l-8 20-3-9z')+'导航</a>':'')+'</article>').join('')
+}
+onhashchange=()=>{render();scrollTo(0,0)};render()
+if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js')
+</script>
+</html>
+
