@@ -379,8 +379,8 @@
   }
 </style>
 </head>
-<body><a style="display:block;padding:12px;text-align:center" href="./?v=0820#2">← 返回随身行程</a>
-<div style="padding:12px;text-align:center;background:#def5f1;color:#075854"><b>1 月 2 日　08:20 取车 · 19:50 还车</b>　<a href="#timeline">查看时间表</a></div>
+<body><a style="display:block;padding:12px;text-align:center" href="./?v=1100#2">← 返回随身行程</a>
+<div style="padding:12px;text-align:center;background:#def5f1;color:#075854"><b>1 月 2 日　08:20 取车 · 11:00 烟墩角 · 19:50 还车</b>　<a href="#timeline">查看时间表</a></div>
 
 <header class="hero">
   <img class="hero-bg" src="https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_fireworks.jpg" alt="威海雪夜蓝调火炬八街实景" />
@@ -468,7 +468,7 @@
         </div>
         <div class="booked-item">
           <strong>🚗 仅周六（1/2）租车 1 天</strong><br/>
-          <strong>幸福门银座家居自助点</strong> 08:00 从酒店步行出发，08:20 取已租的 <strong>领克 01（5 座 SUV）</strong>（5 人自驾含司机刚好 5 座！查轮胎 / -20℃ 玻璃水 / 全险）→ <strong>烟墩角 → 成山头[备选] → 布鲁威斯号 → 那香海海岸 → 韩乐坊晚餐 → 当晚回幸福门还车！</strong><br/>
+          <strong>幸福门银座家居自助点</strong> 08:00 从酒店步行出发，08:20 取已租的 <strong>领克 01（5 座 SUV）</strong>（5 人自驾含司机刚好 5 座！查轮胎 / -20℃ 玻璃水 / 全险）→ <strong>11:00 烟墩角 → 成山镇午餐 → 布鲁威斯号 → 那香海海岸 → 韩乐坊晚餐 → 当晚回幸福门还车！</strong><br/>
           <span style="color:var(--good);font-size:11.6px;">提前确认晚 20:00 前后自助还车流程</span>
         </div>
         <div class="booked-item">
@@ -643,7 +643,7 @@
   </section>
 
   <!-- SECTION 4: REAL INTERACTIVE MAPS (4 TABS: AMAP + OFFICIAL LIUGONGDAO) -->
-  <section id="map-section"><p style="color:#075854;font-weight:bold">1 月 2 日 · 幸福门 08:20 取车，19:50 还车。成山头为备选。</p>
+  <section id="map-section"><p style="color:#075854;font-weight:bold">1 月 2 日 · 幸福门 08:20 取车，11:00 到烟墩角，19:50 还车。今天跳过成山头。</p>
     <div class="sec-head">
       <div>
         <div class="sec-kicker">REAL MAPS · 高德真实路网底图 + 官方刘公岛导览图</div>
@@ -670,7 +670,7 @@
 
       <div class="map-grid">
         <div class="map-stage">
-          <div class="map-badge-floating" id="map-route-badge">Day 2 倒走自驾：起 幸福门取车 → 1 烟墩角 → 2 成山头(选) → 3 布鲁威斯 → 4 那香海海岸 → 晚 韩乐坊</div>
+          <div class="map-badge-floating" id="map-route-badge">Day 2 倒走自驾：起 幸福门取车 → 11:00 烟墩角 → 12:30 成山镇午餐 → 3 布鲁威斯 → 4 那香海海岸 → 晚 韩乐坊</div>
           <button class="rmap-zoom-btn" onclick="zoomActiveMap()">🔍 放大原图</button>
 
           <div class="rmap-wrap" id="rmap-east"></div>
@@ -978,7 +978,7 @@ const STOPS = {
   yandunjiao: {
     title: "烟墩角（免费大天鹅 + 百年海草房）",
     order: "Day 2 · 第 1 站",
-    time: "1/2 10:00–11:00（免费）",
+    time: "1/2 11:00–11:45（免费）",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_swan.jpg",
     cap: "大天鹅实景（Whooper swan, Wikimedia Commons）",
     parking: "停「烟墩角村口东崮停车场」（冬季天鹅旺季约 ¥10/天，村内单行听交警指挥别硬开进小巷）。",
@@ -987,9 +987,9 @@ const STOPS = {
     bullets: ["从幸福门出发约 70 km（车程 1h15m–1h30m，留意暗冰）", "安静远拍，别追逐大喊或乱投喂"]
   },
   chengshantou: {
-    title: "成山头风景区（晴天备选 · 天尽头）",
-    order: "Day 2 · 第 2 站（可选）",
-    time: "1/2 11:30–12:30（备选，午餐改为 13:00）",
+    title: "成山头风景区（本次跳过）",
+    order: "Day 2 · 第 2 站（跳过）",
+    time: "1/2 不安排，11:45 从烟墩角直接去成山镇午餐",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_2day_sunny.jpg",
     cap: "冬日荣成海岸 · @今天天气晴",
     parking: "停「成山头风景区官方停车场」（约 ¥10/次，车位规范）。",
@@ -1000,7 +1000,7 @@ const STOPS = {
   bruviss: {
     title: "布鲁威斯号搁浅巨轮（电影感网红）",
     order: "Day 2 · 第 3 站",
-    time: "1/2 13:15–14:00（免费）",
+    time: "1/2 14:00–14:45（免费）",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_bruviss_snow.jpg",
     cap: "暴雪中的布鲁威斯号 · @云栖梧📷（小红书 2026-11-20）",
     parking: "停「布鲁威斯号 1/2/3/4 号官方停车场 / 小五队抱海驿站」（¥0–10/次或 ¥2/h）。⚠ 严禁把车开上沙滩防陷车！",
@@ -1022,7 +1022,7 @@ const STOPS = {
   naxianghai: {
     title: "那香海钻石沙滩（橘子海日落收尾）",
     order: "Day 2 · 第 4 站",
-    time: "1/2 14:30–16:40（免费）",
+    time: "1/2 15:15–16:40（免费）",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_city.jpg",
     cap: "那香海海岸草亭与风车实景（Wikimedia Commons）",
     parking: "停「那香海钻石沙滩浴场官方停车场」（首 15 分钟/1 小时免费，超后 ¥5/小时，单日封顶约 ¥30；别停路边私人野空地）。",
@@ -1103,7 +1103,7 @@ const STOPS = {
 const REAL_MAPS = {
   east: {
     img: "assets/maps/map_day2_east.png",
-    badge: "08:20 取车 → 10:00 烟墩角 → 11:45 成山镇午餐 → 13:15 布鲁威斯号 → 14:30 那香海 → 17:40 韩乐坊 → 19:50 还车",
+    badge: "08:20 取车 → 11:00 烟墩角 → 12:30 成山镇午餐 → 14:00 布鲁威斯号 → 15:15 那香海 → 17:40 韩乐坊 → 19:50 还车",
     attr: "底图来源：© 高德地图（坐标已 WGS-84→GCJ-02 校验）",
     defaultStop: "yandunjiao",
     zoomCap: "Day 2 荣成东线一天自驾真实路网底图（© 高德地图）",
@@ -1115,7 +1115,7 @@ const REAL_MAPS = {
     pins: [
       { stop: "car_pickup", label: "起", cls: "k-start", x: 15.44, y: 18.63, tag: "幸福门取车/酒店", pos: "right" },
       { stop: "yandunjiao", label: "1", cls: "k-spot", x: 65.25, y: 68.05, tag: "1·烟墩角", pos: "right" },
-      { stop: "chengshantou", label: "2", cls: "k-opt", x: 81.05, y: 44.34, tag: "2·成山头(选)", pos: "above" },
+      { stop: "chengshantou", label: "2", cls: "k-opt", x: 81.05, y: 44.34, tag: "2·成山头(跳过)", pos: "above" },
       { stop: "swan_lake", label: "湖", cls: "k-opt", x: 65.86, y: 54.66, tag: "天鹅湖(易收费)", pos: "right" },
       { stop: "bruviss", label: "3", cls: "k-spot", x: 63.72, y: 41.99, tag: "3·布鲁威斯", pos: "above" },
       { stop: "naxianghai", label: "4", cls: "k-spot", x: 47.32, y: 42.26, tag: "4·那香海海岸", pos: "above" },
@@ -1272,27 +1272,23 @@ const TIMELINE_DAYS = [
     day: "Day 2 全天｜2027 年 1 月 2 日（周六）· 仅此一天自驾领克 01（5 座）走荣成东线 → 韩乐坊晚餐 → 当晚还车",
     sub: "幸福门银座家居 08:20 取车 / 当晚 19:50 还车（总里程约 160–190 km）· 日出 07:06 / 日落 16:45",
     items: [
-      { id: "w3", time: "08:20–10:00", dur: "100 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "幸福门银座家居自助点取领克 01（5 座）→ 直奔烟墩角（约 70 km）",
+      { id: "w3", time: "08:20–11:00", dur: "160 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "幸福门银座家居自助点取领克 01（5 座）→ 11:00 到烟墩角（含验车及途中机动时间）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_swan.jpg", cap: "大天鹅实景",
         desc: "08:00 从酒店出发，08:20 取车，08:35 验车后出发。距凯里亚德步行 10–15 min（打车 5 min）取已租的领克 01（仅租今天 1 天）！大行李留酒店，后排 3 人穿羽绒服略挤（中间有地台凸起），建议每站轮换座位。必查：① 轮胎/冬季胎、② -20℃ 防冻玻璃水与除雾、③ 全险及当晚 20:00 前后的自助还车方式。趁早走 G228/威石线，背阴弯道警惕暗冰！",
         tags: ["领克01·5座刚好", "大箱留酒店", "警惕暗冰"], addr: "威海市环翠区幸福门银座家居" },
-      { id: "w4", time: "10:00–11:00", dur: "60 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "烟墩角海草房 & 免费近距离看大天鹅（11:00 离开）",
+      { id: "w4", time: "11:00–11:45", dur: "45 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "烟墩角海草房 & 免费近距离看大天鹅（11:45 离开）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_swans.jpg", cap: "小红书实拍 · @好旅途",
-        desc: "停车约 ¥5–10/次（东崮停车场），村边海湾免费看大天鹅配百年海草房！早晨 8–10 点天鹅最活跃靠岸，中午会游远休息，倒走先来这里超值。安静远拍，别追逐乱喂。",
-        tags: ["免费", "8-10点最活跃", "停车约¥10"], addr: "烟墩角村" },
-      { id: "w5", time: "11:30–12:30", dur: "60 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "【备选，替代主线午餐时段】成山头风景区“天尽头” / 或直接去渔家午饭",
-        img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_2day_sunny.jpg", cap: "冬日荣成海岸 · @今天天气晴",
-        desc: "主线跳过此站，11:45 到成山镇午餐。若去成山头，10:40 离开烟墩角，13:00 午餐，14:15 看巨轮，15:30 到那香海，16:40 仍需返程。大门票约 ¥140–150/人（5 人 ¥700+，停车约 ¥10/次），冬季悬崖风极猛、惊涛拍岸非常壮观。若觉得太贵或太冷，建议直接跳过省 1.5 小时，轻松多留给午饭和那香海海岸！",
-        tags: ["门票约¥140–150", "风大备选", "也可直接午饭"], addr: "成山头风景区停车场" },
-      { id: "w6", time: "11:45–12:45", dur: "60 分钟", kind: "food", trains: ["1440"], d3: ["haiyuan","liugong"], title: "荣成成山镇渔家热饭（回血充电）",
+        desc: "停车约 ¥5–10/次（东崮停车场），村边海湾免费看大天鹅配百年海草房！11:00 到村口，11:45 出发去成山镇。安静远拍，别追逐乱喂。",
+        tags: ["免费", "11:45 离开", "停车约¥10"], addr: "烟墩角村" },
+      { id: "w6", time: "12:30–13:30", dur: "60 分钟", kind: "food", trains: ["1440"], d3: ["haiyuan","liugong"], title: "荣成成山镇渔家热饭（回血充电）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_food_seafood.jpg", cap: "菜品示意参考图",
         desc: "吃顿热乎鲅鱼水饺、温热海鲜锅或家常渔家菜，顺便车内/店里给手机补电回温（背面贴暖宝宝！）。",
         tags: ["回血保暖", "手机充电"], addr: "荣成市成山镇" },
-      { id: "w7", time: "13:15–14:00", dur: "45 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "布鲁威斯号搁浅巨轮（1–4号/砂石停车场）",
+      { id: "w7", time: "14:00–14:45", dur: "45 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "布鲁威斯号搁浅巨轮（1–4号/砂石停车场）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_bruviss_snow.jpg", cap: "小红书初雪实拍 · @云栖梧📷",
         desc: "免费远观，巨轮配海鸥宿命感极强。重要自驾提示：停正规 1–4 号或砂石停车场，千万别把车开上沙滩防陷车！海风如刀割，拍 20–30 分钟立刻上车暖和。",
         tags: ["免费", "严禁开上沙滩", "口罩挡沙风"], addr: "布鲁威斯号搁浅巨轮" },
-      { id: "w8", time: "14:30–16:40", dur: "130 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "那香海钻石沙滩浴场 + 三角咖啡屋避寒等橘子海",
+      { id: "w8", time: "15:15–16:40", dur: "85 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "那香海钻石沙滩浴场 + 三角咖啡屋（16:40 返程）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_city.jpg", cap: "那香海海岸草亭与风车实景",
         desc: "倒走最爽的收尾！下午顺光照那香海，停官方停车场（¥5/h 封顶¥30），钻进海边咖啡屋喝热饮看冬日橘子海（日落约 16:45）。16:40 返程，不等日落，沿途经区约 50 min 直达韩乐坊！",
         tags: ["免费", "日落 16:45", "咖啡屋避寒"], addr: "那香海钻石沙滩浴场" },
@@ -1411,7 +1407,7 @@ const SPOTS_DATA = [
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_swan.jpg", imgNote: "Whooper swan 实景",
     pros: ["成群西伯利亚大天鹅就在村边海湾里，近距离配海草房太震撼", "免费开放！比收费天鹅湖观景台更近更值"],
     cons: ["距市区 70 km（车程 1h15m），公交极少；中午天鹅会远离岸边"],
-    tip: "1/2 第一站 10:00 到！保持距离别惊扰投喂。", addr: "烟墩角村",
+    tip: "1/2 第一站 11:00 到！保持距离别惊扰投喂。", addr: "烟墩角村",
     xhs: "https://www.xiaohongshu.com/explore/6b1a74b3000000002a0051c9" },
   { id: "spot-bruviss", name: "布鲁威斯号沉船", badge: "电影感网红", badgeCls: "", price: "免费", sub: "定位「布鲁威斯号搁浅巨轮」",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_bruviss_snow.jpg", imgNote: "初雪实景 · @云栖梧📷",
