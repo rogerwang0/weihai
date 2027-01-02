@@ -379,7 +379,7 @@
   }
 </style>
 </head>
-<body><a style="display:block;padding:12px;text-align:center" href="./?v=1100#2">← 返回随身行程</a>
+<body><a style="display:block;padding:12px;text-align:center" href="./?v=1445#2">← 返回随身行程</a>
 <div style="padding:12px;text-align:center;background:#def5f1;color:#075854"><b>1 月 2 日　08:20 取车 · 11:00 烟墩角 · 19:50 还车</b>　<a href="#timeline">查看时间表</a></div>
 
 <header class="hero">
@@ -1000,7 +1000,7 @@ const STOPS = {
   bruviss: {
     title: "布鲁威斯号搁浅巨轮（电影感网红）",
     order: "Day 2 · 第 3 站",
-    time: "1/2 14:00–14:45（免费）",
+    time: "1/2 14:45–15:30（免费）",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_bruviss_snow.jpg",
     cap: "暴雪中的布鲁威斯号 · @云栖梧📷（小红书 2026-11-20）",
     parking: "停「布鲁威斯号 1/2/3/4 号官方停车场 / 小五队抱海驿站」（¥0–10/次或 ¥2/h）。⚠ 严禁把车开上沙滩防陷车！",
@@ -1022,7 +1022,7 @@ const STOPS = {
   naxianghai: {
     title: "那香海钻石沙滩（橘子海日落收尾）",
     order: "Day 2 · 第 4 站",
-    time: "1/2 15:15–16:40（免费）",
+    time: "1/2 16:00–16:40（免费）",
     img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_city.jpg",
     cap: "那香海海岸草亭与风车实景（Wikimedia Commons）",
     parking: "停「那香海钻石沙滩浴场官方停车场」（首 15 分钟/1 小时免费，超后 ¥5/小时，单日封顶约 ¥30；别停路边私人野空地）。",
@@ -1103,7 +1103,7 @@ const STOPS = {
 const REAL_MAPS = {
   east: {
     img: "assets/maps/map_day2_east.png",
-    badge: "08:20 取车 → 11:00 烟墩角 → 12:30 成山镇午餐 → 14:00 布鲁威斯号 → 15:15 那香海 → 17:40 韩乐坊 → 19:50 还车",
+    badge: "08:20 取车 → 11:00 烟墩角 → 12:30 成山镇午餐 → 14:45 布鲁威斯号 → 16:00 那香海 → 17:40 韩乐坊 → 19:50 还车",
     attr: "底图来源：© 高德地图（坐标已 WGS-84→GCJ-02 校验）",
     defaultStop: "yandunjiao",
     zoomCap: "Day 2 荣成东线一天自驾真实路网底图（© 高德地图）",
@@ -1282,13 +1282,13 @@ const TIMELINE_DAYS = [
         tags: ["免费", "11:45 离开", "停车约¥10"], addr: "烟墩角村" },
       { id: "w6", time: "12:30–13:30", dur: "60 分钟", kind: "food", trains: ["1440"], d3: ["haiyuan","liugong"], title: "荣成成山镇渔家热饭（回血充电）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_food_seafood.jpg", cap: "菜品示意参考图",
-        desc: "吃顿热乎鲅鱼水饺、温热海鲜锅或家常渔家菜，顺便车内/店里给手机补电回温（背面贴暖宝宝！）。",
+        desc: "13:30 餐后出发，预留沿途和停车时间，14:45 到布鲁威斯号。吃顿热乎鲅鱼水饺、温热海鲜锅或家常渔家菜，顺便车内/店里给手机补电回温（背面贴暖宝宝！）。",
         tags: ["回血保暖", "手机充电"], addr: "荣成市成山镇" },
-      { id: "w7", time: "14:00–14:45", dur: "45 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "布鲁威斯号搁浅巨轮（1–4号/砂石停车场）",
+      { id: "w7", time: "14:45–15:30", dur: "45 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "布鲁威斯号搁浅巨轮（1–4号/砂石停车场）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/xhs/xhs_wh_bruviss_snow.jpg", cap: "小红书初雪实拍 · @云栖梧📷",
         desc: "免费远观，巨轮配海鸥宿命感极强。重要自驾提示：停正规 1–4 号或砂石停车场，千万别把车开上沙滩防陷车！海风如刀割，拍 20–30 分钟立刻上车暖和。",
         tags: ["免费", "严禁开上沙滩", "口罩挡沙风"], addr: "布鲁威斯号搁浅巨轮" },
-      { id: "w8", time: "15:15–16:40", dur: "85 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "那香海钻石沙滩浴场 + 三角咖啡屋（16:40 返程）",
+      { id: "w8", time: "16:00–16:40", dur: "40 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan","liugong"], title: "那香海钻石沙滩浴场 + 三角咖啡屋（16:40 返程）",
         img: "https://alovwang-sys.github.io/Travel_plan/weihai-trip-20270101/assets/images/wh_city.jpg", cap: "那香海海岸草亭与风车实景",
         desc: "倒走最爽的收尾！下午顺光照那香海，停官方停车场（¥5/h 封顶¥30），钻进海边咖啡屋喝热饮看冬日橘子海（日落约 16:45）。16:40 返程，不等日落，沿途经区约 50 min 直达韩乐坊！",
         tags: ["免费", "日落 16:45", "咖啡屋避寒"], addr: "那香海钻石沙滩浴场" },
